@@ -36,7 +36,7 @@ A captivating space-themed timing game built with React. Test your reflexes as y
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/orbit-tap.git
+git clone https://github.com/kul1bit/orbit-tap.git
 cd orbit-tap
 ```
 
